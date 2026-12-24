@@ -1,0 +1,6 @@
+event,frame,seconds,reference
+switch,24,0.3833,pilot relay
+raise,61,1.0000,hoist
+slew,280,4.6500,gear ring and rollers
+lower,699,11.6333,reversed hoist
+land,907,15.1000,contact and decay
