@@ -1,0 +1,21 @@
+{
+ "frames": 960,
+ "comparison": "Decoded 320 x 180 area-filtered RGB, unsigned 8-bit levels. Mean absolute difference across all channels and samples.",
+ "audio_correlation": 0.9998923455255719,
+ "audio_peak_frame": 907,
+ "proxy_audio_correlation": 0.9991494902448346,
+ "proxy_peak_frame": 907,
+ "mean_master_mae": 2.39052587300539,
+ "max_master_mae": 2.811990737915039,
+ "mean_proxy_mae": 2.663332467277845,
+ "max_proxy_mae": 3.327280044555664,
+ "max_step": 12.2290620803833,
+ "max_step_frame": 338,
+ "full_repeated_frames": [],
+ "proxy_repeated_frames": [],
+ "large_step_check": [],
+ "proxy_large_step_check": [],
+ "max_luma_step": 1.0204505920410156,
+ "min_cyan_at_payload": 44.0,
+ "weak_signal_count": 0
+}

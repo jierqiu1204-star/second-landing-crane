@@ -1,0 +1,11 @@
+﻿编号,项目,来源与处理,对应文件或范围,授权与凭证,署名及限制
+A01,机械、货箱、工位与厂房,按题材自行设计，Blender 网格、曲线、文字和分件建模,01_project、03_cache/Baked.blend,制作记录与 08_preview/checks/bake.json,作品内无外购模型、客户 CAD、人物肖像或商标
+A02,灯光与材质,程序节点、面光源及世界背景,01_project、03_cache,02_assets/Assets.md 与主工程自包含检查,无外部贴图包、HDRI 或图库
+A03,机构与摄影,三轴骨骼、刚性层级、驱动器、相机曲线及烘焙副本,01_project、03_cache,08_preview/checks/check_controller.py 与逐帧实测,不需第三方绑定插件
+A04,辅助制作与核验,使用 OpenAI Codex 辅助编写 Blender 脚本、检查工具及文档,工程与 08_preview/checks,Evidence.md 第 1 项,已披露辅助生成，服务本身不随包转让
+A05,机械拟音,OpenAI Sound 为本片生成的机械音效，剪辑时对齐、调电平并淡出,06_audio 两份 WAV、05_edit 与两份 MP4 的音轨,Evidence.md 第 1 项与源文件哈希,无录音库、乐曲、人声或参考片音轨
+T01,工程文字与字形,Blender 内建 Bfont，文字对象可编辑,01_project、03_cache,Evidence.md 第 2 项,字体随 Blender 加载，未随包分发字体程序
+T02,核验图排版,macOS 自带黑体、Hiragino Sans GB、Menlo、Arial Bold,08_preview 的核验图与联系表,Evidence.md 第 3 项,图中文字为像素，无独立字库或嵌入字体，重开工程不依赖这些字体
+T03,制作和后期工具,Blender、Python、NumPy、Pillow、FFmpeg、ffprobe,工程、图表、成片及测试,Evidence.md 第 4 项,未附带应用程序或运行时，保留各项目自身权利
+D01,成片、原图、时间线和证据,同一场景的原始输出、剪辑和验证,04_render、05_edit、07_output、08_preview,Schedule.md、manifest.json、SHA256SUMS,按原委托与平台条款执行
+R01,题材与公开示例,仅参照机械动作、复杂度与交付格式,不在作品包内,Rights.md 中委托方一栏,参考片、文档及其权利不随本作品交付

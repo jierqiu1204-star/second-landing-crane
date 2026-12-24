@@ -1,0 +1,2 @@
+﻿名称,类型,软件,片长,镜头,帧率,分辨率,渲染,采样,色彩,输出格式,后期,仿真,声音
+第二个落点 / Second Landing,产品、机械、物体运动,Blender 5.3.1,16 秒,S01 连续长镜头,60 fps,1920×1080,Cycles,16 上限，自适应，OpenImageDenoise,"AgX, Medium High Contrast, -0.48 EV",RGB PNG 16 位，H.264 MP4,Blender 序列编辑器，FFmpeg 编码，未合成外部画面,刚性零件运动学，逐帧烘焙,48 kHz 立体声，机械拟音，无人声

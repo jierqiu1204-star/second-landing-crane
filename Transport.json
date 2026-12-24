@@ -1,0 +1,283 @@
+{
+ "project": "Second Landing",
+ "tag": "SL-v1.0",
+ "root": "Second_Landing",
+ "manifest_sha256": "61da92b98fb696a2b55a15e74b3a8fd2d5f65d4ed73e36ef00eefb72767cefbe",
+ "checksum_file_sha256": "dcd833a5223b7a115d540ee9871586e4d37ce4c94c1398a65cfed62aa8f25e35",
+ "checksum_file_bytes": 93295,
+ "files": 1014,
+ "total_bytes": 8616483946,
+ "archives": [
+  {
+   "file": "Second_Landing_Core.zip",
+   "bytes": 138583535,
+   "count": 54,
+   "raw_bytes": 140898714,
+   "sha256": "e6d14d43f12bc309cbebef2cf5e7aa1f95e7bb036d204fb52c4ba60abe9f8f4f"
+  },
+  {
+   "file": "S01_0001-0040.zip",
+   "bytes": 360013152,
+   "count": 40,
+   "raw_bytes": 360006890,
+   "sha256": "47c70f2e32065d1804fbf6a2ecc7a129c9872c1d09323f9794128d6a84df9417",
+   "frames": [
+    1,
+    40
+   ]
+  },
+  {
+   "file": "S01_0041-0080.zip",
+   "bytes": 359011599,
+   "count": 40,
+   "raw_bytes": 359005337,
+   "sha256": "9f02b1d23be56a5acdbc84a41b94f10c79c052e8f1a8d9a15d88bd1a9c9d2401",
+   "frames": [
+    41,
+    80
+   ]
+  },
+  {
+   "file": "S01_0081-0120.zip",
+   "bytes": 349018067,
+   "count": 40,
+   "raw_bytes": 349011805,
+   "sha256": "0c02739239216f17246346478646a6142e93e1ceeb312b78ac224fcc9b7d1a66",
+   "frames": [
+    81,
+    120
+   ]
+  },
+  {
+   "file": "S01_0121-0160.zip",
+   "bytes": 346795531,
+   "count": 40,
+   "raw_bytes": 346789269,
+   "sha256": "60cf3cc475069a3e9556e0aa256145efe14b86567d9110befa55571ea3fcaa8c",
+   "frames": [
+    121,
+    160
+   ]
+  },
+  {
+   "file": "S01_0161-0200.zip",
+   "bytes": 342671870,
+   "count": 40,
+   "raw_bytes": 342665608,
+   "sha256": "15b514cad3c33a939b537d6648f6b0cb02b9f9d54b8e96506e60eff3aeae2e2c",
+   "frames": [
+    161,
+    200
+   ]
+  },
+  {
+   "file": "S01_0201-0240.zip",
+   "bytes": 341216348,
+   "count": 40,
+   "raw_bytes": 341210086,
+   "sha256": "91bafb41602698c1e990974760402a8dfe2699f0877c61d76fc2f50c5a181715",
+   "frames": [
+    201,
+    240
+   ]
+  },
+  {
+   "file": "S01_0241-0280.zip",
+   "bytes": 337207801,
+   "count": 40,
+   "raw_bytes": 337201539,
+   "sha256": "c8bbc7da4ecdacf2a4db922dc91ac42eb88334f40399c04ae12f8511635633ce",
+   "frames": [
+    241,
+    280
+   ]
+  },
+  {
+   "file": "S01_0281-0320.zip",
+   "bytes": 350043578,
+   "count": 40,
+   "raw_bytes": 350037316,
+   "sha256": "627fe07959fa83ce675212f3c9128d0b67fdf59633a6d6223381474d4fc5fcaf",
+   "frames": [
+    281,
+    320
+   ]
+  },
+  {
+   "file": "S01_0321-0360.zip",
+   "bytes": 357812461,
+   "count": 40,
+   "raw_bytes": 357806199,
+   "sha256": "5acafd44fd37da9aa3a3e02188fdc48f5a3010c65efabb610613736e2d9194e4",
+   "frames": [
+    321,
+    360
+   ]
+  },
+  {
+   "file": "S01_0361-0400.zip",
+   "bytes": 356860095,
+   "count": 40,
+   "raw_bytes": 356853833,
+   "sha256": "5235aba31535fede6249efc92bd8d319996c90e0ff60593b702ab7a93d3206f9",
+   "frames": [
+    361,
+    400
+   ]
+  },
+  {
+   "file": "S01_0401-0440.zip",
+   "bytes": 363600517,
+   "count": 40,
+   "raw_bytes": 363594255,
+   "sha256": "8e225c5c538def4ca7906489f9b20a48551b23df87acbc0bec6e09b6b25ff1ee",
+   "frames": [
+    401,
+    440
+   ]
+  },
+  {
+   "file": "S01_0441-0480.zip",
+   "bytes": 372146349,
+   "count": 40,
+   "raw_bytes": 372140087,
+   "sha256": "46067262bb8eaa736c0d8d528e78309e1cee0ad2ff2d23311b8cf98962b11f27",
+   "frames": [
+    441,
+    480
+   ]
+  },
+  {
+   "file": "S01_0481-0520.zip",
+   "bytes": 377043884,
+   "count": 40,
+   "raw_bytes": 377037622,
+   "sha256": "07eb98ad25e3c7695030d11bb983ffa04b4f570ee8362fb663dc35a4aed58889",
+   "frames": [
+    481,
+    520
+   ]
+  },
+  {
+   "file": "S01_0521-0560.zip",
+   "bytes": 374969787,
+   "count": 40,
+   "raw_bytes": 374963525,
+   "sha256": "a475099dbc661248fdf269dedf5761f749f3e63b88598ff1f4c342351e22b2cd",
+   "frames": [
+    521,
+    560
+   ]
+  },
+  {
+   "file": "S01_0561-0600.zip",
+   "bytes": 364785044,
+   "count": 40,
+   "raw_bytes": 364778782,
+   "sha256": "2ca050c16909cbe5539100c20bd33fcd1af774df9b9420b2aa3e8637626d1f77",
+   "frames": [
+    561,
+    600
+   ]
+  },
+  {
+   "file": "S01_0601-0640.zip",
+   "bytes": 352054157,
+   "count": 40,
+   "raw_bytes": 352047895,
+   "sha256": "d9592ba3e65ab22c0b953dace7b3ce3bbb344aab853fd56d9060d9678605eb40",
+   "frames": [
+    601,
+    640
+   ]
+  },
+  {
+   "file": "S01_0641-0680.zip",
+   "bytes": 342956409,
+   "count": 40,
+   "raw_bytes": 342950147,
+   "sha256": "cd7d2515ca09973e474fa3dd136fbea32c441178d26f8b874e31e12caa419d74",
+   "frames": [
+    641,
+    680
+   ]
+  },
+  {
+   "file": "S01_0681-0720.zip",
+   "bytes": 340929114,
+   "count": 40,
+   "raw_bytes": 340922852,
+   "sha256": "01689988791c48d39006308c9d3267d45bb3c30c57544fb83ba5047d4206d10a",
+   "frames": [
+    681,
+    720
+   ]
+  },
+  {
+   "file": "S01_0721-0760.zip",
+   "bytes": 343144972,
+   "count": 40,
+   "raw_bytes": 343138710,
+   "sha256": "3a9b0feedcf515a981988d62aaa2fa724c8a2cd331f230454c61fa1ecc9d2d29",
+   "frames": [
+    721,
+    760
+   ]
+  },
+  {
+   "file": "S01_0761-0800.zip",
+   "bytes": 346165444,
+   "count": 40,
+   "raw_bytes": 346159182,
+   "sha256": "f4cccd79b62f9272043c261ee8f14f9f02bd2af1f0c29c2aa10e81f54a0e3b6e",
+   "frames": [
+    761,
+    800
+   ]
+  },
+  {
+   "file": "S01_0801-0840.zip",
+   "bytes": 348284602,
+   "count": 40,
+   "raw_bytes": 348278340,
+   "sha256": "17eb92e3637622344da193233ee0d797d55dc428f8d7707b6615f4aa36c7f474",
+   "frames": [
+    801,
+    840
+   ]
+  },
+  {
+   "file": "S01_0841-0880.zip",
+   "bytes": 354055215,
+   "count": 40,
+   "raw_bytes": 354048953,
+   "sha256": "c35390f4929e829800f64d0706e985b320ca0169b0bf4b45a3b07ded4fba37c4",
+   "frames": [
+    841,
+    880
+   ]
+  },
+  {
+   "file": "S01_0881-0920.zip",
+   "bytes": 352476182,
+   "count": 40,
+   "raw_bytes": 352469920,
+   "sha256": "6ab0cfb86e972bd1a99e3980aa4357fe98016bb6a423a9e8f8e9e827b64d9410",
+   "frames": [
+    881,
+    920
+   ]
+  },
+  {
+   "file": "S01_0921-0960.zip",
+   "bytes": 342473342,
+   "count": 40,
+   "raw_bytes": 342467080,
+   "sha256": "14351e8cc199d566b2dae6b9680e7a372c037f43dbe20fe9660990e3bfdb6355",
+   "frames": [
+    921,
+    960
+   ]
+  }
+ ]
+}

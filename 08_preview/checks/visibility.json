@@ -1,0 +1,10 @@
+{
+ "frames": 960,
+ "rays_per_frame": 9,
+ "probe_positions": "cargo local x -0.30/0/+0.30 m, y -0.18/0/+0.18 m, z 0.132 m",
+ "all_rays": 8640,
+ "rays_first_hit_cargo": 8640,
+ "min_visible": 9,
+ "fully_blocked": [],
+ "other_first_hits": {}
+}
