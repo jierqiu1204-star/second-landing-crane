@@ -1,0 +1,60 @@
+{
+  "source": "Second_Landing.blend",
+  "blender": "5.3.1",
+  "frames": 960,
+  "frame_rate": 60,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "objects": 573,
+  "external_files": 0,
+  "render_engine": "CYCLES",
+  "samples": 16,
+  "invalid_drivers": [],
+  "outside_frame": [],
+  "min_edge": 0.014106,
+  "clearance_mm": {
+    "flange_side": 4.999991,
+    "housing_below_beam": 7.499509,
+    "A_guide": 11.500001,
+    "A_stops": 6.000012,
+    "B_guide": 11.500001,
+    "B_stops": 6.000012
+  },
+  "max_abs": {
+    "wrap_error_mm": 0.00034332,
+    "tyre_gap_mm": 5.588e-05,
+    "roll_err_mm": 0.00055075,
+    "rail_skew_mm": 7.2e-07,
+    "pulley_gap_mm": 4.7e-07,
+    "joint_mm": 0.00023842,
+    "lug_xy_mm": 0.0,
+    "attached_bottom_gap_mm": 7.629e-05,
+    "camera_m_per_frame": 0.10925896,
+    "mesh_rolling_gap_mm": 0.05617016
+  },
+  "initial": [
+    1,
+    0.0,
+    4000.0,
+    100.00032186508179,
+    680.0003051757812,
+    -4.19616708313697e-06,
+    -2.098083541568485e-06,
+    4719.99979019165,
+    0.000419616708313697
+  ],
+  "end": [
+    960,
+    60.000001669652114,
+    5599.999904632568,
+    420.00001668930054,
+    1000.0,
+    -6.399998188018799,
+    -3.1999990940093994,
+    4400.000095367432,
+    639.99981880188
+  ],
+  "approach_error_mm": 0.0002384185791015625
+}

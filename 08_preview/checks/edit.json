@@ -1,0 +1,11 @@
+{
+ "version": "5.3.1",
+ "frames": 960,
+ "channels": 2,
+ "start": 1,
+ "end": 960,
+ "sequence": "//../04_render/S01/",
+ "sound": "//../06_audio/02_Cycle_48k.wav",
+ "fps": 60,
+ "source_sha256": "90c558a64dd38d07fd7bea9691b5dc3fec238a204306e3a5b2007d760d1b8f28"
+}

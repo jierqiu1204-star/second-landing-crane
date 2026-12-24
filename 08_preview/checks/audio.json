@@ -1,0 +1,12 @@
+{
+ "source": "OpenAI Sound / generated mechanical foley",
+ "duration_s": 16,
+ "start_switch_shift_ms": -130,
+ "landing_shift_ms": -72,
+ "landing_peak_frame": 907,
+ "sample_rate": 48000,
+ "channels": 2,
+ "samples": 768000,
+ "peak_db": -1.494,
+ "rms_db": -22.715
+}
